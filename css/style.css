@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+
+  font-style: normal;
+}
+
+h1{
+    font-size: 2em;
+    font-weight: 800;
+    color: #612406;
+    text-align: center;
+}
+h2{
+    font-size: 1.50em;
+    font-weight: 700;
+    color: #612406;
+    text-align: center;
+}
+header p{
+    background-color: #f3df85;
+    cursor: pointer;
+    border-radius: 70px;
+    padding: 1em;
+    font-weight: 600;
+    color: #612406;
+    text-align: center;
+}
+#containerNav{
+    background-color: #fbf7e3;
+    border-radius: 70px;
+    padding: 1em;
+    margin: 2em;
+    margin-bottom: 4em;
+    display: flex;
+    flex-direction: column;
+}
+.shop{
+    margin-bottom: 0.5em;
+    font-size: 2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+}
+.shop img{
+    width: 20%;
+}
+.divContainer{
+    margin-bottom: 1em;
+    display: flex;
+    justify-content: space-around;
+    gap: 0.5em;
+}
+.divContainer p{
+    width: 140px;
+}
+.Products{
+    background-color: #fbf7e3;
+    margin: 1em;
+    border-radius: 70px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.Products img{
+    width: 100%;
+}
+.description{
+    width: 100%;
+    margin: 1em 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.Products button{
+    margin: 1em 0;
+    cursor: pointer;
+    background-color: #f3df85;
+    border: none;
+    border-radius: 70px;
+    padding: 1em;
+    font-size: 1em;
+    font-weight: 600;
+    color: #612406;
+}
+.description p{
+    font-weight: 600;
+    color: #612406;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+#footer{
+    background-color: #fbf7e3;
+    border-radius: 60px;
+    padding: 2em;
+    line-height: 1.5em;
+    margin: 1em;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2em;
+}
+#footer img{
+    width: 90%;
+}
+@media screen and (min-width:568px){
+   
+    #containerNav{
+    background-color: #fbf7e3;
+    border-radius: 70px;
+    padding: 1em;
+    margin: 2em;
+    margin-bottom: 4em;
+    display: flex;
+}
+article{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly; 
+    gap: 1.5em;
+}
+.Products{
+    flex: 0 0 calc(50% - 1.5em);
+    box-sizing: border-box;
+}
+
+}
